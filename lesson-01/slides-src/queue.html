@@ -1,0 +1,32 @@
+<section id="queue" data-transition="fade" style="background:#0F1B2D;color:#E6EDF7;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:40px">
+<p style="font-size:24px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#7FA2FF">Структуры данных</p>
+<h2 style="font-size:56px;font-weight:600;line-height:1.1;color:#F4F6F8">Очередь: первым вошёл, первым вышел</h2>
+<div style="display:flex;align-items:center;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:28px;color:#FF9A5C">dequeue</p>
+<x-shape kind="arrow-left" style="width:80px;height:44px;background:#FF9A5C"></x-shape>
+<div style="width:128px;height:128px;background:#FF9A5C;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:40px;font-weight:600;color:#0F1B2D">A</p></div>
+<div style="width:128px;height:128px;background:#172A44;border:2px solid #2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:40px;color:#E6EDF7">B</p></div>
+<div style="width:128px;height:128px;background:#172A44;border:2px solid #2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:40px;color:#E6EDF7">C</p></div>
+<div style="width:128px;height:128px;background:#172A44;border:2px solid #2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:40px;color:#E6EDF7">D</p></div>
+<x-shape kind="arrow-left" style="width:80px;height:44px;background:#7FA2FF"></x-shape>
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:28px;color:#7FA2FF">enqueue</p>
+</div>
+<div style="display:flex;gap:32px">
+<div style="flex:1;background:#172A44;border:2px solid #2A3F5E;border-radius:16px;padding:32px 40px;display:flex;flex-direction:column;gap:12px">
+<h3 style="font-size:36px;font-weight:600;line-height:1.2;color:#E6EDF7">Операции</h3>
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:28px;line-height:1.35;color:#E6EDF7"><span style="font-family:'JetBrains Mono', 'Courier New', monospace;font-weight:600;color:#7FA2FF">enqueue</span> — добавить элемент в конец очереди</p>
+<p style="font-size:28px;line-height:1.35;color:#E6EDF7"><span style="font-family:'JetBrains Mono', 'Courier New', monospace;font-weight:600;color:#FF9A5C">dequeue</span> — убрать первый (самый давний) элемент и вернуть его</p>
+<p style="font-size:28px;line-height:1.35;color:#E6EDF7"><span style="font-family:'JetBrains Mono', 'Courier New', monospace;font-weight:600;color:#7FA2FF">top</span> — посмотреть первый элемент, не убирая</p>
+<p style="font-size:28px;line-height:1.35;color:#E6EDF7"><span style="font-family:'JetBrains Mono', 'Courier New', monospace;font-weight:600;color:#7FA2FF">is_empty</span> — проверить, пуста ли очередь</p>
+</div>
+<p style="font-size:32px;line-height:1.35;color:#E6EDF7">Все четыре операции — O(1).</p>
+</div>
+</div>
+<div style="position:absolute;left:128px;right:128px;bottom:64px;display:flex;justify-content:space-between"><p style="font-size:24px;color:#A9B6C8">Структуры данных и алгоритмы · тема 1.1</p><p style="font-size:24px;color:#A9B6C8">26 / 28</p></div>
+<aside>Время: 3 мин. Очередь покупателей: новый становится в хвост, обслуживается тот, кто стоит первым (FIFO, first-in first-out).
+Исправление относительно пособия ч.1: в абзаце про стек и очередь там сказано, что в очереди «удаляется последний элемент». Это ошибка: в очереди удаляется ПЕРВЫЙ (самый давний) элемент, в стеке — последний. Там же написано «очереди и массивы могут быть реализованы...», по смыслу должно быть «очереди и стеки».
+Операции из пособия: enqueue (в конец), dequeue (из начала), is_empty, top. Все O(1) при правильной реализации.
+Почему не list.pop(0): удаление из начала списка Python сдвигает все остальные элементы, то есть O(n). Мои замеры (Python 3.13): очистка очереди из 100 000 элементов через list.pop(0) — около 0,83 с, через collections.deque.popleft() — около 7 мс (быстрее примерно в 110 раз); при 200 000 элементов разрыв около 290 раз, потому что одна стоит O(n²), другая O(n).
+Дополнительно: обход в ширину и очереди задач (брокеры сообщений) — типичные применения очереди.</aside>
+</section>

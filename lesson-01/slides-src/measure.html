@@ -1,0 +1,30 @@
+<section id="measure" data-transition="fade" style="display:flex; flex-direction:column; gap:40px; padding:128px 128px 160px; background:#f4f6f8">
+  <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:24px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:#2358d6">О-большое</p>
+  <h2 style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:56px; font-weight:600; line-height:1.1; color:#0f1b2d">Живой замер на Python</h2>
+  <div style="display:flex; flex-direction:row; gap:48px; align-items:start">
+    <div style="display:flex; flex-direction:column; gap:28px; flex:1.2">
+      <table style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:32px; color:#2d3a4b">
+        <tr><th style="width:32%; color:#5a6676">Размер списка</th><th style="width:34%; color:#5a6676">Полный перебор</th><th style="width:34%; color:#5a6676">Бинарный поиск</th></tr>
+        <tr><td>10 000</td><td>0,44 мс</td><td>1,5 мкс</td></tr>
+        <tr><td>1 000 000</td><td>43,8 мс</td><td>2,0 мкс</td></tr>
+        <tr><td>10 000 000</td><td>521 мс</td><td>2,6 мкс</td></tr>
+      </table>
+      <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:28px; line-height:1.4; color:#5a6676">Худший случай: элемента в списке нет. Замер на Python 3.13: запустите код на своём ноутбуке, цифры будут другими, а соотношение таким же.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:24px; flex:1">
+      <div style="display:flex; flex-direction:column; gap:8px; padding:32px 40px; background:#ffffff; border:2px solid #d8dfe8; border-radius:16px">
+        <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:120px; font-weight:700; line-height:1.05; color:#2358d6">×1,8</p>
+        <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:28px; line-height:1.4; color:#5a6676">во столько раз выросло время бинарного поиска, когда данных стало в 1000 раз больше</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:8px; padding:32px 40px; background:#ffffff; border:2px solid #d8dfe8; border-radius:16px">
+        <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:120px; font-weight:700; line-height:1.05; color:#c2410c">×1 200</p>
+        <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:28px; line-height:1.4; color:#5a6676">во столько раз выросло время перебора при том же росте данных</p>
+      </div>
+    </div>
+  </div>
+  <div style="position:absolute; right:128px; bottom:64px; left:128px; display:flex; flex-direction:row; justify-content:space-between">
+    <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:24px; color:#5a6676">Структуры данных и алгоритмы · тема 1.1</p>
+    <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:24px; color:#5a6676">16 / 28</p>
+  </div>
+  <aside>Время: 3 мин. Запустить замер в ноутбуке вживую (time.perf_counter, список list(range(n)), поиск значения -1): перебор — один запуск, бинарный — 1000 повторов и среднее. Мои замеры (Python 3.13, худший случай): n = 10 000 — перебор 0,44 мс, бинарный 1,5 мкс; n = 1 000 000 — 43,8 мс и 2,0 мкс; n = 10 000 000 — 521 мс и 2,6 мкс. Рост данных в 1000 раз: бинарный ×1,8, перебор ×1185 (на слайде округлено до 1 200). На вашем ноутбуке цифры будут другими, это нормально: важно соотношение. Замечание: бинарный поиск на чистом Python — несколько микросекунд даже на 10 миллионах; перебор — полсекунды. Это и есть O(log n) против O(n). Если на занятии запускается Python 3.14 или 3.15, цифры чуть изменятся (в 3.15 заметно улучшен экспериментальный JIT), но порядок разницы сохранится.</aside>
+</section>

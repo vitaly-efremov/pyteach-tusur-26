@@ -1,0 +1,26 @@
+<section id="bigo" data-transition="fade" style="background:#F4F6F8;color:#0F1B2D;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:40px">
+<p style="font-size:24px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#2358D6">О-большое</p>
+<h2 style="font-size:56px;font-weight:600;line-height:1.1;color:#0F1B2D">Как растёт число шагов при росте данных</h2>
+<p style="font-size:36px;line-height:1.4;color:#2D3A4B">О-большое — функция от размера входа n, которая оценивает асимптотическую сложность: как увеличивается число шагов алгоритма, когда данных становится больше.</p>
+<div style="display:flex;gap:32px">
+<div style="flex:1;background:#FFFFFF;border:2px solid #D8DFE8;border-radius:16px;padding:36px;display:flex;flex-direction:column;gap:16px">
+<h3 style="font-size:36px;font-weight:600;line-height:1.2;color:#0F1B2D">Худший случай</h3>
+<p style="font-size:28px;line-height:1.4;color:#5A6676">Число шагов не превышает значения функции. Это верхняя граница.</p>
+</div>
+<div style="flex:1;background:#FFFFFF;border:2px solid #D8DFE8;border-radius:16px;padding:36px;display:flex;flex-direction:column;gap:16px">
+<h3 style="font-size:36px;font-weight:600;line-height:1.2;color:#0F1B2D">Операции, а не секунды</h3>
+<p style="font-size:28px;line-height:1.4;color:#5A6676">Считаем число шагов алгоритма, оно не зависит от компьютера и языка. Время работы растёт вместе с числом шагов.</p>
+</div>
+<div style="flex:1;background:#FFFFFF;border:2px solid #D8DFE8;border-radius:16px;padding:36px;display:flex;flex-direction:column;gap:16px">
+<h3 style="font-size:36px;font-weight:600;line-height:1.2;color:#0F1B2D">Константы убираем</h3>
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:28px;line-height:1.5;color:#2D3A4B">O(n + 5) = O(n)</p>
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:28px;line-height:1.5;color:#2D3A4B">O(2·log n) = O(log n)</p>
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:28px;line-height:1.5;color:#2D3A4B">O(2) = O(1)</p>
+</div>
+</div>
+<div style="position:absolute;left:128px;right:128px;bottom:64px;display:flex;justify-content:space-between"><p style="font-size:24px;color:#5A6676">Структуры данных и алгоритмы · тема 1.1</p><p style="font-size:24px;color:#5A6676">13 / 28</p></div>
+<aside>Время: 2 мин.
+Три мысли: 1) О-большое — верхняя оценка, то есть худший случай; 2) оно считает число операций (шагов), а не секунды: один и тот же алгоритм на разных компьютерах работает с разной скоростью, но число шагов от компьютера не зависит; время работы — следствие, оно растёт вместе с числом операций, поэтому на практике о времени говорят условно; 3) константы и слагаемые меньшего порядка отбрасываются, потому что при больших n они не влияют на рост.
+Важная оговорка из пособия ч.1: О-большое — это максимальное число операций, то есть худший сценарий. Для списка из 2 элементов перебор в среднем даже быстрее бинарного поиска; с ростом списка перебор проигрывает с большим отрывом.
+Предупреждение: О-большое ничего не говорит о качестве реализации. Алгоритм с лучшей оценкой на маленьких данных может быть медленнее на практике, поэтому замеры не отменяются.</aside>
+</section>

@@ -1,0 +1,48 @@
+<section id="arrayins" data-transition="fade" style="background:#0F1B2D;color:#E6EDF7;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:32px">
+<p style="font-size:24px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#7FA2FF">Структуры данных</p>
+<h2 style="font-size:56px;font-weight:600;line-height:1.1;color:#F4F6F8">Массив: вставка</h2>
+<div style="display:flex;gap:64px;align-items:flex-start">
+<div style="flex:1.3;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-size:28px;line-height:1.3;color:#A9B6C8"><b style="color:#F4F6F8">Было.</b> В массиве четыре элемента и одна свободная ячейка в конце.</p>
+<div style="display:flex;gap:10px">
+<div style="width:96px;height:96px;background:#2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">10</p></div>
+<div style="width:96px;height:96px;background:#2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">20</p></div>
+<div style="width:96px;height:96px;background:#2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">30</p></div>
+<div style="width:96px;height:96px;background:#2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">40</p></div>
+<div style="width:96px;height:96px;border:2px dashed #5F7090;border-radius:12px"></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-size:28px;line-height:1.3;color:#A9B6C8"><b style="color:#F4F6F8">Сдвигаем вправо.</b> 40, 30 и 20 по очереди уходят на ячейку вправо.</p>
+<div style="display:flex;gap:10px">
+<div style="width:96px;height:96px;background:#2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">10</p></div>
+<div style="width:96px;height:96px;border:2px dashed #5F7090;border-radius:12px"></div>
+<div style="width:96px;height:96px;background:#FF9A5C;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#0F1B2D">20</p></div>
+<div style="width:96px;height:96px;background:#FF9A5C;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#0F1B2D">30</p></div>
+<div style="width:96px;height:96px;background:#FF9A5C;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#0F1B2D">40</p></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-size:28px;line-height:1.3;color:#A9B6C8"><b style="color:#F4F6F8">Записываем 25.</b> Место на позиции 1 освободилось.</p>
+<div style="display:flex;gap:10px">
+<div style="width:96px;height:96px;background:#2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">10</p></div>
+<div style="width:96px;height:96px;background:#2358D6;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">25</p></div>
+<div style="width:96px;height:96px;background:#2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">20</p></div>
+<div style="width:96px;height:96px;background:#2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">30</p></div>
+<div style="width:96px;height:96px;background:#2A3F5E;border-radius:12px;display:flex;align-items:center;justify-content:center"><p style="font-size:40px;font-weight:600;color:#F4F6F8">40</p></div>
+</div>
+</div>
+</div>
+<div style="flex:1;background:#172A44;border:2px solid #2A3F5E;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:16px;align-self:flex-start">
+<p style="font-size:120px;font-weight:700;line-height:1.05;color:#FF9A5C">O(n)</p>
+<p style="font-size:28px;line-height:1.4;color:#E6EDF7">Чтобы вставить элемент в середину, сдвигаем все элементы справа от позиции. В худшем случае (вставка в начало) это n сдвигов. Оранжевым отмечены сдвинутые элементы. Если свободной ячейки нет, создаётся новый массив побольше и все элементы копируются в него: это тоже O(n).</p>
+</div>
+</div>
+<div style="position:absolute;left:128px;right:128px;bottom:64px;display:flex;justify-content:space-between"><p style="font-size:24px;color:#A9B6C8">Структуры данных и алгоритмы · тема 1.1</p><p style="font-size:24px;color:#A9B6C8">19 / 28</p></div>
+<aside>Время: 2 мин. Иллюстрация к строке «вставить» со слайда 18: показываем, откуда берётся O(n).
+Отвечая на вопрос «сдвигаем реально или пересоздаём массив?»: если в массиве есть запас места (ёмкость больше текущей длины), элементы реально сдвигаются на месте, новый массив не создаётся. Новый массив создаётся только когда места не хватает: выделяется блок побольше и все элементы копируются. На практике так же устроены динамические массивы в разных языках (std::vector в C++, ArrayList в Java, срезы в Go, list в Python): они держат запас ёмкости, вставка в середину сдвигает элементы внутри того же блока памяти, а перевыделение с копированием происходит редко, при исчерпании запаса, и размер обычно растёт в 1,5–2 раза. Поэтому добавление в конец в среднем O(1), а вставка в середину или в начало всё равно O(n) из-за сдвигов. В пособии ч.1 описан массив строго фиксированной длины, для него вставка всегда означает пересоздание.
+В массиве [10, 20, 30, 40] есть свободная ячейка в конце (длина массива фиксирована, поэтому место нужно иметь заранее; если места нет, массив приходится создавать заново и копировать, это тоже O(n)). Чтобы вставить 25 на позицию 1, сдвигаем вправо 40, затем 30, затем 20 (именно в таком порядке, иначе перезапишем данные), и только потом записываем 25.
+Вставка в конец массива сдвигов не требует, самая дорогая — вставка в начало.
+Вопрос в зал: «Сколько сдвигов при вставке в начало массива из 1000 элементов?» (1000). Цифры в примере придуманы для слайда.</aside>
+</section>

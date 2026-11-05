@@ -1,0 +1,23 @@
+<section id="linear" data-transition="fade" style="display:flex; flex-direction:column; gap:40px; padding:128px 128px 160px; background:#f4f6f8">
+  <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:24px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:#2358d6">Поиск</p>
+  <h2 style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:56px; font-weight:600; line-height:1.1; color:#0f1b2d">Полный перебор на Python</h2>
+  <div style="display:flex; flex-direction:row; gap:48px; align-items:center">
+    <div style="display:flex; flex-direction:column; gap:6px; flex:1.4; padding:44px 48px; background:#0f1b2d; border-radius:16px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:32px; line-height:1.45; color:#e6edf7"><span style="color:#7fa2ff">def</span> linear_search(items, target):</p>
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:32px; line-height:1.45; color:#e6edf7">&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#7fa2ff">for</span> i, value <span style="color:#7fa2ff">in</span> enumerate(items):</p>
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:32px; line-height:1.45; color:#e6edf7">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#7fa2ff">if</span> value == target:</p>
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:32px; line-height:1.45; color:#e6edf7">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#7fa2ff">return</span> i</p>
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:32px; line-height:1.45; color:#e6edf7">&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#7fa2ff">return</span> <span style="color:#ffb37a">-1</span></p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:20px; flex:1">
+      <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:36px; line-height:1.35; color:#2d3a4b">Проверяем элементы подряд, пока не найдём нужный. Не нашли — вернём -1.</p>
+      <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:120px; font-weight:700; line-height:1.05; color:#2358d6">O(n)</p>
+      <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:28px; line-height:1.4; color:#5a6676">В худшем случае проверяем все n элементов. Работает на любом списке, отсортированном или нет.</p>
+    </div>
+  </div>
+  <div style="position:absolute; right:128px; bottom:64px; left:128px; display:flex; flex-direction:row; justify-content:space-between">
+    <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:24px; color:#5a6676">Структуры данных и алгоритмы · тема 1.1</p>
+    <p style="font-family:'IBM Plex Sans', Arial, sans-serif; font-size:24px; color:#5a6676">11 / 28</p>
+  </div>
+  <aside>Время: 3 мин. Живой запуск в ноутбуке: linear_search([4, 8, 15, 16, 23, 42], 23) даёт 4; поиск отсутствующего значения даёт -1. Худший случай: элемента нет (или он последний) — проверяем все n. Лучший: элемент первый, один шаг. «О-большое» описывает именно худший случай (подробнее на слайде 13). Полезно знать: выражение x in список в Python — тот же полный перебор, O(n). В классе можно спросить: «Сколько шагов при списке из миллиона элементов?» — ответ «до миллиона». Наглядно перебор показан на слайде 7; следующий слайд — код бинарного поиска, а саму идею мы уже разобрали на слайдах 8–9.</aside>
+</section>
