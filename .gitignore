@@ -1,2 +1,12 @@
 .DS_Store
 .ipynb_checkpoints/
+
+# Файлы, которые создаёт ноутбук «1.8 Модули» при запуске
+__pycache__/
+/temperature.py
+/greetings.py
+/greetings_v2.py
+/charts.py
+/reports.py
+/geometry/
+/plugins/
